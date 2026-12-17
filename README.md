@@ -21,8 +21,8 @@ See the function [get_power](./monitor.py#:~:text=def%20get_power) in [monitor.p
 
 ### Install
 
-Add https://github.com/bennieswart/home-assistant-addons to the addon store repositories and you will get a `Pylontech Battery` listed there.
-Note that this assumes the battery is `/dev/ttyUSB`. If you have other USB to Serial devices connected this might be wrong.
+Add https://github.com/pnavcam/hassio-pylontech to the addon store repositories and you will get a `Pylontech Battery` listed there.
+Set the _device path_ on the configuration page. Also, configure the _broker's IP address_ and _access credentials_. Finally, you must define _mqtt_client_id_ with your desired identifier.
 
 ### Manual build and run
 
@@ -50,3 +50,4 @@ This code only supports RS232 communication and will not work with RS485.
 ### Known working configurations
 
 - Four Pylontech US3000C running on Raspberry Pi 4.
+- 1 UPower EcoLine UE-48Li3600V2 + 1 UPower UEs-48LI3600WH Pylontech compatibles batteries on NUC (model NUC6CAYH)
